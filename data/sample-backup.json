@@ -1,0 +1,47 @@
+{
+  "profile": {
+    "name": "Алекс",
+    "gender": "male",
+    "age": 28,
+    "height": 178,
+    "weight": 74,
+    "goal": "maintain",
+    "budget": 15000,
+    "mealsPerDay": 3,
+    "favorites": ["Курица", "Авокадо", "Овсяные хлопья"],
+    "dislikes": ["Брокколи"],
+    "allergies": [],
+    "onboarded": true
+  },
+  "settings": {
+    "theme": "dark",
+    "accent": "purple",
+    "notifications": true,
+    "waterGoal": 2500,
+    "sleepGoal": 8,
+    "stepGoal": 10000,
+    "compactMode": false
+  },
+  "schedule": [
+    { "id": "id_demo1", "title": "Работа", "days": [0, 1, 2, 3, 4], "start": "09:00", "end": "18:00", "color": "var(--accent)" },
+    { "id": "id_demo2", "title": "Спортзал", "days": [1, 3, 5], "start": "19:00", "end": "20:00", "color": "var(--accent)" }
+  ],
+  "diet": {
+    "daily": {
+      "meals": [
+        { "recipeId": "r_oatmeal", "name": "Овсяная каша с ягодами", "type": "breakfast", "calories": 340, "protein": 12, "fat": 8, "carbs": 55 },
+        { "recipeId": "r_chicken_rice", "name": "Курица с рисом и брокколи", "type": "lunch", "calories": 520, "protein": 42, "fat": 14, "carbs": 55 },
+        { "recipeId": "r_steak", "name": "Стейк с салатом", "type": "dinner", "calories": 480, "protein": 45, "fat": 28, "carbs": 8 }
+      ]
+    }
+  },
+  "shopping": [
+    { "id": "id_sh1", "name": "Куриное филе", "qty": 300, "unit": "г", "checked": false }
+  ],
+  "pantry": [],
+  "habits": [
+    { "id": "id_h1", "name": "Пить воду", "icon": "💧", "history": {} }
+  ],
+  "achievements": {},
+  "stats": { "cookedMeals": 0, "totalHabits": 0, "totalSteps": 0, "openStreak": 1, "_open_day": "2026-07-14" }
+}
